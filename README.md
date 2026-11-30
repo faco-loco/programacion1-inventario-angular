@@ -1,59 +1,61 @@
-# InventarioP1
+# Inventario de productos con Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+**Estudiante:** Francisco Xavier Pástor Ortega
+**Asignatura:** Programación 1 · Universidad Central del Ecuador
 
-## Development server
+## Descripción
+Es na plicación web en Angular para gestionar un inventario de productos.
+Esta permite listar, agregar, buscar por ID, editar y eliminar productos, con validaciones,
+indicadores del inventario y filtro por nombre o categoría.
+Los datos viven en un arreglo local de 15 objetos y este no usa base de datos,
+así que al recargar la página siempre vuelven a los valores iniciales.
 
-To start a local development server, run:
+## Requisitos
+- Node.js y npm
+- Angular CLI: `npm install -g @angular/cli`
 
+## Cómo ejecutarlo
 ```bash
+npm install
 ng serve
 ```
+Luego se debe abrir `http://localhost:4200` en el navegador.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Instrucciones de uso
+1. Se debe revisar los **indicadores**: total de productos, unidades en existencia, valor del inventario, precio máximo, productos con stock bajo y agotados.
+2. En el **listado**, la columna Estado muestra *Agotado* (stock = 0) o *Stock bajo* (0 < stock < 5).
+3. Se usa el **filtro** para buscar por nombre o categoría.
+4. **Agregar:** este llena el formulario y despues se pulsa "Agregar producto".
+5. **Buscar por ID:** aqui se escribe un ID y luego hay que pulsar "Buscar".
+6. **Editar:** se presiona "Editar" en una fila, se cambian los datos y luego oprimir "Guardar cambios".
+7. **Eliminar:** presionar "Eliminar" y este se confirma en la ventana.
 
-## Code scaffolding
+## Reglas de validación
+- Nombre: el nombre no puede estar vacío.
+- Categoría: Computadoras, Periféricos o Accesorios.
+- Precio: debe ser mayor que 0.
+- Stock: es entero mayor o igual que 0.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Capturas
 
-```bash
-ng generate component component-name
-```
+### Pantalla principal
+![Pantalla principal](capturas/principal.png)
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Crear un producto válido
+![Agregar producto](capturas/agregar.png)
 
-```bash
-ng generate --help
-```
+### Validación: el precio negativo es rechazado
+![Error de validación](capturas/negativo.png)
 
-## Building
+### Modificar el stock
+![Editar producto](capturas/modificar.png)
 
-To build the project run:
+### Eliminar un producto
+![Eliminar producto](capturas/eliminar.png)
 
-```bash
-ng build
-```
+### Buscar producto existente e inexistente
+![Buscar por ID](capturas/producto_existente.png)
+![Buscar por ID](capturas/producto_inexistente.png)
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Indicadores actualizados
+![Indicadores](capturas/indicadores.png)
