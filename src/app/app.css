@@ -1,0 +1,10 @@
+.encabezado { background: #1f3a5f; color: white; padding: 20px 32px; }
+.encabezado h1 { margin: 0 0 6px; }
+.encabezado p { margin: 0 0 12px; }
+.menu { display: flex; gap: 12px; align-items: center; }
+.menu a { color: white; text-decoration: none; padding: 6px 14px; border-radius: 6px; border: 1px solid white; }
+.menu a.activo { background: white; color: #1f3a5f; }
+.menu button { background: transparent; color: white; border: 1px solid white; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+.ayuda { margin-top: 12px; background: rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 10px 14px; }
+.ayuda p { margin: 4px 0; }
+main { padding: 24px 32px; }

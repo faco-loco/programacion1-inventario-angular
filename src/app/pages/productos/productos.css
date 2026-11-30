@@ -1,0 +1,24 @@
+.panel { background: white; border-radius: 8px; padding: 16px 20px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.panel h2 { margin-top: 0; font-size: 1.15rem; color: #1f3a5f; }
+.mensaje { padding: 10px 14px; border-radius: 6px; background: #e3f6e8; color: #17632e; border: 1px solid #b6e3c3; }
+.mensaje.error { background: #fde8e8; color: #a12626; border-color: #f3b7b7; }
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.tarjeta { background: #eef3fa; border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 4px; }
+.tarjeta span { font-size: .85rem; color: #556; }
+.tarjeta strong { font-size: 1.4rem; color: #1f3a5f; }
+.formulario { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; }
+input, select { padding: 8px; border: 1px solid #bbb; border-radius: 6px; font-size: 1rem; }
+.botones, .barra { display: flex; gap: 10px; align-items: center; margin: 12px 0; }
+button { background: #1f3a5f; color: white; border: none; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+button.secundario { background: #777; }
+button.editar { background: #2d7dd2; margin-right: 6px; }
+button.eliminar { background: #c0392b; }
+.resultado { background: #eef3fa; padding: 10px 14px; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e2e2e2; }
+th { background: #1f3a5f; color: white; }
+.etiqueta { padding: 3px 10px; border-radius: 12px; font-size: .8rem; font-weight: bold; }
+.etiqueta.agotado { background: #fde8e8; color: #a12626; }
+.etiqueta.bajo { background: #fff3cd; color: #8a6d0b; }
+.etiqueta.ok { background: #e3f6e8; color: #17632e; }
