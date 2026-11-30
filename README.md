@@ -4,7 +4,7 @@
 **Asignatura:** Programación 1 · Universidad Central del Ecuador
 
 ## Descripción
-Es una plicación web en Angular para gestionar un inventario de productos.
+Es una aplicación web en Angular para gestionar un inventario de productos.
 Permite listar, agregar, buscar por ID, editar y eliminar productos, con validaciones,
 indicadores del inventario y filtro por nombre o categoría.
 Los datos viven en un arreglo local de 15 objetos y este no usa base de datos,
